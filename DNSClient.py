@@ -56,11 +56,16 @@ def exfiltrate_info(domain, question_type): # testing method for part 2
 
         
 if __name__ == '__main__':
+    
+    # Set the type of DNS query to be performed
     question_type = 'A'
 
-    # result = compare_dns_servers(domainList,question_type)
-    result = query_dns_server('nyu.edu.',question_type)
+    # Call the function to print the results from querying both DNS servers
+    #local_external_DNS_output(question_type)
+    
+    # Call the function to compare the results from both DNS servers and print the result
+    result = compare_dns_servers(domainList,question_type)
+    result = query_local_dns_server('nyu.edu.',question_type)
     print(result)
-
     
     #print(exfiltrate_info())
